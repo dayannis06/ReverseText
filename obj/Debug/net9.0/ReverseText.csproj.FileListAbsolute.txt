@@ -1,0 +1,14 @@
+/Users/dduarte/Projects/CSharp/ReverseText/ReverseText/bin/Debug/net9.0/ReverseText
+/Users/dduarte/Projects/CSharp/ReverseText/ReverseText/bin/Debug/net9.0/ReverseText.deps.json
+/Users/dduarte/Projects/CSharp/ReverseText/ReverseText/bin/Debug/net9.0/ReverseText.runtimeconfig.json
+/Users/dduarte/Projects/CSharp/ReverseText/ReverseText/bin/Debug/net9.0/ReverseText.dll
+/Users/dduarte/Projects/CSharp/ReverseText/ReverseText/bin/Debug/net9.0/ReverseText.pdb
+/Users/dduarte/Projects/CSharp/ReverseText/ReverseText/obj/Debug/net9.0/ReverseText.GeneratedMSBuildEditorConfig.editorconfig
+/Users/dduarte/Projects/CSharp/ReverseText/ReverseText/obj/Debug/net9.0/ReverseText.AssemblyInfoInputs.cache
+/Users/dduarte/Projects/CSharp/ReverseText/ReverseText/obj/Debug/net9.0/ReverseText.AssemblyInfo.cs
+/Users/dduarte/Projects/CSharp/ReverseText/ReverseText/obj/Debug/net9.0/ReverseText.csproj.CoreCompileInputs.cache
+/Users/dduarte/Projects/CSharp/ReverseText/ReverseText/obj/Debug/net9.0/ReverseText.dll
+/Users/dduarte/Projects/CSharp/ReverseText/ReverseText/obj/Debug/net9.0/refint/ReverseText.dll
+/Users/dduarte/Projects/CSharp/ReverseText/ReverseText/obj/Debug/net9.0/ReverseText.pdb
+/Users/dduarte/Projects/CSharp/ReverseText/ReverseText/obj/Debug/net9.0/ReverseText.genruntimeconfig.cache
+/Users/dduarte/Projects/CSharp/ReverseText/ReverseText/obj/Debug/net9.0/ref/ReverseText.dll
